@@ -53,6 +53,7 @@ const SERVICE_OPTIONS = {
   "07": "UPS Worldwide Express",
   "65": "UPS Worldwide Saver",
   "54": "UPS Worldwide Express Plus",
+  "13": "UPS Express Saver",
 };
 
 // Max quantities **per package** (from your sheet)
@@ -82,7 +83,8 @@ const RULES = {
     CA: [
       { code: "11", name: "UPS Standard", eta: "5–7 business days" },
       { code: "08", name: "UPS Expedited", eta: "3–5 business days" },
-      { code: "01", name: "UPS Express",   eta: "1–2 business days" },
+      { code: "13", name: "UPS Express Saver", eta: "Next business day (typically by 12 noon)" }
+      { code: "01", name: "UPS Express",   eta: "Next business day (typically by 10:30am)" },
     ],
     "CA→US": [
       { code: "11", name: "UPS Standard", eta: "5–7 business days" },
