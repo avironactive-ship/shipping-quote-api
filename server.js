@@ -83,7 +83,7 @@ const RULES = {
     CA: [
       { code: "11", name: "UPS Standard", eta: "5–7 business days" },
       { code: "08", name: "UPS Expedited", eta: "3–5 business days" },
-      { code: "13", name: "UPS Express Saver", eta: "Next business day (typically by 12 noon)" }
+      { code: "13", name: "UPS Express Saver", eta: "Next business day (typically by 12 noon)" },
       { code: "01", name: "UPS Express",   eta: "Next business day (typically by 10:30am)" },
     ],
     "CA→US": [
