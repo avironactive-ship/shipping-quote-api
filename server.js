@@ -38,7 +38,7 @@ const PRODUCT_PRESETS = {
   "ATS4":    { desc: "Screen ATS4",                  length: 25, width: 7,  height: 17, weight: 16, signature: true,  size: 'large'  },
   "ATS5":    { desc: "Screen ATS5",                  length: 25, width: 7,  height: 17, weight: 16, signature: true,  size: 'large'  },
   "BTS4":    { desc: "Screen BTS4",                  length: 25, width: 7,  height: 17, weight: 16, signature: true,  size: 'large'  },
-  "1 TSR1 BR": { desc: "A single Return Spring",     length: 8,  width: 8,  height: 8,  weight: 8,  signature: false, size: 'large'  },
+  "TSR1 BR": { desc: "Return Spring",     length: 8,  width: 8,  height: 8,  weight: 8,  signature: false, size: 'large'  },
   // "2 TSR1 BR": REMOVED
   "ISR/TSR - HW Stopper & TSR - HW73": { desc: "Rod & Stoppers", length: 11, width: 8, height: 3, weight: 2, signature: false, size: 'small' },
   "TSR1 PA": { desc: "Power Adapter",                length: 8,  width: 2,  height: 6,  weight: 2,  signature: false, size: 'medium' },
